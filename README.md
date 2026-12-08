@@ -4,10 +4,11 @@ The static website for [Fly Not High](https://github.com/zxd-games/fly-not-high)
 
 ## Preview and deploy
 
-Use an installed [Wrangler CLI](https://developers.cloudflare.com/workers/wrangler/install-and-update/).
+Run the commands from the repository root with Node.js 22.12 or later. Cloudflare access to the `electerm.org` zone is required to deploy.
 
 ```sh
-wrangler dev
+npx wrangler@4.171.1 dev
+npx wrangler@4.171.1 deploy
 ```
 
-From the repository root, run `wrangler deploy` with Cloudflare access to the `electerm.org` zone. Wrangler uploads `public/` directly to Workers Static Assets and attaches the custom domain configured in `wrangler.toml`.
+Wrangler uploads `public/` directly to Workers Static Assets and attaches the custom domain configured in `wrangler.toml`.
