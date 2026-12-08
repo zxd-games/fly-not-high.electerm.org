@@ -1,0 +1,14 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='utf-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1')
+    meta(name='theme-color' content='#101e28')
+    link(rel='icon' href='/assets/rider.webp' type='image/webp')
+    link(rel='stylesheet' href='/styles.css')
+    block head
+    if pageScript
+      script(type='module' src=pageScript)
+  body
+    .shell
+      block body

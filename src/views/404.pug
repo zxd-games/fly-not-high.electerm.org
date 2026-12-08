@@ -1,0 +1,12 @@
+extends parts/layout
+
+block head
+  title= `Page not found | ${site.name}`
+
+block body
+  main
+    .header
+      a.brand(href='/')= site.name
+    h1.error-title Page not found
+    p
+      a(href='/') Return home

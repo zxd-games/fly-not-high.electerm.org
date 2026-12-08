@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.2rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand img { display: block; border-radius: .6rem; }
+
+.source-link {
+  padding: .4rem .85rem;
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+  font-size: .9rem;
+  text-decoration: none;
+}
+
+.source-link:hover { border-color: var(--gold); color: var(--gold); }
