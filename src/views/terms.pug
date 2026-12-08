@@ -1,0 +1,24 @@
+extends parts/layout
+
+block head
+  title= `Terms of Service | ${site.name}`
+  meta(name='description' content='Terms for using the Fly Not High Android game and its Play Games leaderboard.')
+  link(rel='canonical' href=site.url + 'terms')
+
+block body
+  include parts/header
+  main.legal
+    h1 Terms of Service
+    p.effective-date Effective #[time(datetime='2026-12-09') December 9, 2026]
+    p These terms apply to the Android game #[strong Fly Not High (#[span(lang='zh-Hans') 飞得不高])], developed by Zhao Xudong (zxd-games).
+
+    h2 Using the game
+    p You may install and play the game for personal use under the terms of the store that supplied it. Free flight and time trials are playable offline. Keep leaderboard play fair by submitting genuine times from completed runs and respecting the operation of the service.
+
+    h2 Google Play purchases and leaderboard
+    p Purchases through Google Play are subject to the #[a(href='https://play.google.com/intl/en-us/about/play-terms/index.html') Google Play Terms of Service]. For purchases and refunds, use the options available in Google Play. Your rights under applicable consumer law continue to apply.
+    p The online leaderboard is available in versions with Play Games Services enabled and requires an internet connection and a Play Games profile. Availability depends on Google Play Games Services. The #[a(href='/privacy') Privacy Policy] explains what happens when you sign in or submit a time.
+
+    h2 Support
+    p For questions about the game or these terms, email #[a(href='mailto:zxdong@gmail.com') zxdong@gmail.com].
+  include parts/footer

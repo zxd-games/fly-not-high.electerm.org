@@ -1,0 +1,26 @@
+extends parts/layout
+
+block head
+  title= `Privacy Policy | ${site.name}`
+  meta(name='description' content='How Fly Not High handles game settings, flight records, and Google Play Games leaderboard data.')
+  link(rel='canonical' href=site.url + 'privacy')
+
+block body
+  include parts/header
+  main.legal
+    h1 Privacy Policy
+    p.effective-date Effective #[time(datetime='2026-12-08') December 8, 2026]
+    p This policy applies to the Android game #[strong Fly Not High (#[span(lang='zh-Hans') 飞得不高])], developed by Zhao Xudong (zxd-games). The game is ad-free and can be played offline without signing in.
+
+    h2 Data stored on your device
+    p The game remembers your language, sound, rider, and landscape choices. It also stores your personal best time, checkpoint splits, and the path of your best flight within the game. It uses these records to restore your settings and show your performance. The flight path is part of the simulation. The game does not use your real-world location.
+    p Android keeps these records in the app’s private storage. They stay there until you clear the app’s storage or uninstall it. You can clear them in Android Settings under #[strong Apps → Fly Not High → Storage → Clear storage]. Depending on your device and backup settings, Android may back up or restore eligible app data through its system backup service.
+
+    h2 Google Play Games leaderboard
+    p Some versions include an online leaderboard powered by Google Play Games Services. In those versions, Google Play Games may sign you in automatically when the game starts. Google may process your Play Games player ID, gamer name, and avatar to authenticate you and provide the service. Google’s SDK also collects usage and diagnostic data to maintain and improve the service.
+    p When you tap #[strong Submit time] after a race, the game sends your elapsed time to Google Play Games Services. Google associates that time with your Play Games profile to record and rank your result. Other players may see your rank, time, gamer name, and avatar according to your Play Games privacy settings. The developer does not operate a separate leaderboard server or sell player data.
+    p Google handles the data it receives under its #[a(href='https://policies.google.com/privacy') Privacy Policy]. To manage your profile visibility or remove this game’s data from Google Play Games, use your Play Games profile settings. See #[a(href='https://support.google.com/googleplay/answer/9130646?hl=en') Google’s instructions for deleting Play Games data].
+
+    h2 Contact and support
+    p For privacy questions or deletion requests, email #[a(href='mailto:zxdong@gmail.com') zxdong@gmail.com]. If you email us, we use your email address, message, and any attachments you provide to respond. We keep that correspondence in an access-controlled email account for as long as needed to handle your request and any follow-up, or as required by law.
+  include parts/footer

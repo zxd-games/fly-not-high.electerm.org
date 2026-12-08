@@ -29,7 +29,12 @@ block body
         h2 自由飞行与计时挑战
         p 脚踏飞剑或骑上扫帚，在海岸、丛林、雪山与火山间低空巡航，也可以挑战 1,800 米计时航线，穿过沿途的金色风门。安卓版支持离线游玩，拖动屏幕转向、升降，按住「加速」提速。
 
-  footer.footer
-    = site.name
-    span(aria-hidden='true')= ' · '
-    span(lang='zh-Hans')= site.chineseName
+    section.details(aria-labelledby='leaderboard')
+      div
+        h2#leaderboard Google Play Games leaderboard
+        p In versions with Play Games enabled, the game uses your Play Games profile to sign you in and rank the times you choose to submit. You can fly offline without signing in. See the #[a(href='/privacy') privacy policy] for details.
+      div(lang='zh-Hans')
+        h2 Google Play 游戏排行榜
+        p 支持 Play 游戏的版本使用你的 Play 游戏个人资料登录，并对你主动提交的成绩进行排名。离线飞行无需登录。有关详情请参阅#[a(href='/privacy') 隐私政策]。
+
+  include parts/footer
