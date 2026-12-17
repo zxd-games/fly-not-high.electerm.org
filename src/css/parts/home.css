@@ -40,6 +40,15 @@ h1 span {
   text-wrap: pretty;
 }
 
+.play-badge {
+  display: block;
+  width: fit-content;
+  /* Align the badge inside its transparent padding with the text. */
+  margin: .25rem 0 -12px -12px;
+}
+
+.play-badge img { display: block; }
+
 .screenshot { margin: 0; }
 
 .screenshot img {

@@ -4,4 +4,7 @@ section.hero(aria-labelledby='title')
     h1#title
       = site.name + ' '
       span(lang='zh-Hans')= site.chineseName
-  p.intro Skim the ridgeline on a flying sword or broom. Explore four landscapes in free flight, or race through golden gates on a 1,800-metre time trial.
+  div
+    p.intro Skim the ridgeline on a flying sword or broom. Explore four landscapes in free flight, or race through golden gates on a 1,800-metre time trial.
+    a.play-badge(href=site.googlePlay)
+      img(src='/assets/google-play.png' alt='Get it on Google Play' width='194' height='75')
